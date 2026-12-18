@@ -6,3 +6,5 @@
 config/license.key
 node_modules
 deployment.md
+tests/e2e/test-results
+tests/e2e/playwright-report
