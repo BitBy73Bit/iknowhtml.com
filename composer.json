@@ -4,7 +4,7 @@
   "require": {
     "bitby73bit/craft-submissions-checker": "dev-main",
     "c10d/craft-hcaptcha": "3.0.1",
-    "craftcms/ckeditor": "4.11.5",
+    "craftcms/ckeditor": "5.11.2",
     "craftcms/cms": "^5.0.0",
     "craftcms/guest-entries": "4.1.0",
     "craftcms/postmark": "3.2.0",
@@ -12,7 +12,7 @@
     "doublesecretagency/craft-upvote": "3.1.1",
     "ether/seo": "5.0.0",
     "nystudio107/craft-vite": "5.0.2",
-    "ryssbowh/craft-emails": "3.0.1",
+    "ryssbowh/craft-emails": "4.0.0",
     "ryssbowh/craft-triggers": "3.0.2",
     "vlucas/phpdotenv": "^5.4.0"
   },
@@ -29,11 +29,6 @@
     "optimize-autoloader": true,
     "platform": {
       "php": "8.2"
-    },
-    "audit": {
-      "ignore": {
-        "PKSA-4z6z-zsn6-zwcd": "CKEditor 4.x: fixed only in 5.7+. Already present in 4.9.0; 4.11.5 is needed for Craft 5.12 (Twig 3.31). Remove when moving to CKEditor 5."
-      }
     }
   },
   "scripts": {
