@@ -6,7 +6,7 @@ tabs:
     elementCondition: null
     elements:
       -
-        dateAdded: '2025-07-23T15:44:47+00:00'
+        dateAdded: '2025-07-24T16:51:25+00:00'
         editCondition: null
         elementCondition: null
         fieldUid: 8156bca5-51c7-4b78-89d3-6ab2b1370ed5 # Description
@@ -18,12 +18,12 @@ tabs:
         required: false
         tip: null
         type: craft\fieldlayoutelements\CustomField
-        uid: 8a1edde1-f1f0-43f9-b2e1-fbc812c52181
+        uid: 66393809-57cd-48ac-aba8-f658edf3dc01
         userCondition: null
         warning: null
         width: 100
       -
-        dateAdded: '2025-07-23T16:35:02+00:00'
+        dateAdded: '2025-07-24T16:51:25+00:00'
         editCondition: null
         elementCondition: null
         fieldUid: 44183a63-2451-4bf6-86f1-4b5e29989830 # Gallery
@@ -35,7 +35,24 @@ tabs:
         required: false
         tip: null
         type: craft\fieldlayoutelements\CustomField
-        uid: 25642eb7-3d6e-4e93-976b-e34c9d34f987
+        uid: 527e42bb-2c79-481b-89f5-5cdc7e32a63b
+        userCondition: null
+        warning: null
+        width: 100
+      -
+        dateAdded: '2025-07-24T16:51:25+00:00'
+        editCondition: null
+        elementCondition: null
+        fieldUid: 48cba4cc-32ce-415d-86d0-9110e803a4d8 # Payment link embed
+        handle: null
+        includeInCards: false
+        instructions: null
+        label: null
+        providesThumbs: false
+        required: false
+        tip: null
+        type: craft\fieldlayoutelements\CustomField
+        uid: 2e96fb64-30a2-4f69-9444-387c9ab83bd7
         userCondition: null
         warning: null
         width: 100
@@ -53,23 +70,6 @@ tabs:
         tip: null
         type: craft\stripe\fieldlayoutelements\PricesField
         uid: 37668d30-a5f4-40c1-94f0-fdcb5595c5cf
-        userCondition: null
-        warning: null
-        width: 100
-      -
-        dateAdded: '2025-07-24T16:16:34+00:00'
-        editCondition: null
-        elementCondition: null
-        fieldUid: 48cba4cc-32ce-415d-86d0-9110e803a4d8 # Payment link embed
-        handle: null
-        includeInCards: false
-        instructions: null
-        label: null
-        providesThumbs: false
-        required: false
-        tip: null
-        type: craft\fieldlayoutelements\CustomField
-        uid: c02cf5c3-9e2f-41fc-8021-647d2065d71e
         userCondition: null
         warning: null
         width: 100

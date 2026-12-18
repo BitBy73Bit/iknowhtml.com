@@ -21,7 +21,6 @@ fieldLayouts:
             disabled: false
             elementCondition: null
             id: null
-            includeInCards: false
             inputType: null
             instructions: null
             label: null
@@ -30,7 +29,6 @@ fieldLayouts:
             name: null
             orientation: null
             placeholder: null
-            providesThumbs: false
             readonly: false
             required: true
             size: null
@@ -48,10 +46,8 @@ fieldLayouts:
             elementCondition: null
             fieldUid: d20193d0-40d4-400c-bce2-93f5b8d757d0 # Content
             handle: null
-            includeInCards: false
             instructions: null
             label: null
-            providesThumbs: false
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -65,10 +61,8 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 37f07c62-371d-489f-84be-d2566168b572 # Image
             handle: null
-            includeInCards: false
             instructions: null
             label: null
-            providesThumbs: false
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -82,10 +76,8 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 1180ca24-3298-4cf1-b341-f355e8805a5d # Background colour
             handle: null
-            includeInCards: false
             instructions: null
             label: null
-            providesThumbs: false
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -99,10 +91,8 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 021872fb-5e2c-4c7d-a616-afc7d970e1aa # Text colour
             handle: null
-            includeInCards: false
             instructions: null
             label: null
-            providesThumbs: false
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -122,10 +112,8 @@ fieldLayouts:
             elementCondition: null
             fieldUid: c04aff30-42c4-40f2-b4d2-eb7ffd05d428 # Contributor
             handle: null
-            includeInCards: false
             instructions: null
             label: null
-            providesThumbs: false
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -139,10 +127,8 @@ fieldLayouts:
             elementCondition: null
             fieldUid: f8ad44d3-2823-4bea-a767-b86a578768cd # Contributor link
             handle: null
-            includeInCards: false
             instructions: null
             label: null
-            providesThumbs: false
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -156,10 +142,8 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 5b8dc8a4-2ed7-4e21-8893-9aab2b603850 # Contributor email
             handle: null
-            includeInCards: false
             instructions: null
             label: null
-            providesThumbs: false
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
@@ -179,10 +163,8 @@ fieldLayouts:
             elementCondition: null
             fieldUid: 6ba376e5-616a-43ea-aea1-d6509a324de4 # SEO Metadata
             handle: null
-            includeInCards: false
             instructions: null
             label: null
-            providesThumbs: false
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField

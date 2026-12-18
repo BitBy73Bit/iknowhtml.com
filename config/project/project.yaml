@@ -1,13 +1,16 @@
-dateModified: 1753373794
+dateModified: 1797608124
 email:
   fromEmail: hello@iknowhtml.com
   fromName: 'I Know H.T.M.L'
   replyToEmail: null
   template: null
   transportSettings:
-    messageStream: ''
-    token: $POSTMARK_API_KEY
-  transportType: craftcms\postmark\Adapter
+    host: mail-eu.smtp2go.com
+    password: $SMTP_PASSWORD
+    port: '2525'
+    useAuthentication: '1'
+    username: hello@iknowhtml.com
+  transportType: craft\mail\transportadapters\Smtp
 fs:
   uploads:
     hasUrls: true
@@ -95,10 +98,6 @@ plugins:
                 -
                   - authorUid
                   - aaf7893a-a223-4622-bdaf-440d9db165ff
-  postmark:
-    edition: standard
-    enabled: true
-    schemaVersion: 2.0.1
   seo:
     edition: standard
     enabled: true
@@ -185,7 +184,7 @@ system:
   live: true
   name: 'I Know H.T.M.L'
   retryDuration: null
-  schemaVersion: 5.8.0.3
+  schemaVersion: 5.12.0.2
   timeZone: UTC
 users:
   allowPublicRegistration: false
