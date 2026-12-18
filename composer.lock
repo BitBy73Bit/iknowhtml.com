@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d6f874dfb2084eb9590939029591a2b0",
+    "content-hash": "476f9e0afa0d9ae2d590539548a5eec5",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -651,16 +651,16 @@
         },
         {
             "name": "craftcms/ckeditor",
-            "version": "4.11.5",
+            "version": "5.11.2",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/ckeditor/zipball/106c8dcc3e264f54f33e5db43c191c8d117e2e5e",
-                "reference": "106c8dcc3e264f54f33e5db43c191c8d117e2e5e",
+                "url": "https://api.github.com/repos/craftcms/ckeditor/zipball/9b4326d80175a65b05483054d306efacf4b1a54d",
+                "reference": "9b4326d80175a65b05483054d306efacf4b1a54d",
                 "shasum": ""
             },
             "require": {
-                "craftcms/cms": "^5.6.1",
-                "craftcms/html-field": "^3.4.0",
+                "craftcms/cms": "^5.12.2",
+                "craftcms/html-field": "^3.6.0",
                 "embed/embed": "^4.4",
                 "nystudio107/craft-code-editor": ">=1.0.8 <=1.0.13 || ^1.0.16",
                 "php": "^8.2"
@@ -669,7 +669,7 @@
             "extra": {
                 "name": "CKEditor",
                 "handle": "ckeditor",
-                "documentationUrl": "https://github.com/craftcms/ckeditor/blob/master/README.md"
+                "documentationUrl": "https://github.com/craftcms/ckeditor/blob/5.x/README.md"
             },
             "autoload": {
                 "psr-4": {
@@ -697,11 +697,11 @@
                 "email": "support@craftcms.com",
                 "issues": "https://github.com/craftcms/ckeditor/issues?state=open",
                 "source": "https://github.com/craftcms/ckeditor",
-                "docs": "https://github.com/craftcms/ckeditor/blob/master/README.md",
-                "rss": "https://github.com/craftcms/ckeditor/commits/master.atom"
+                "docs": "https://github.com/craftcms/ckeditor/blob/5.x/README.md",
+                "rss": "https://github.com/craftcms/ckeditor/commits/5.x.atom"
             },
-            "time": "2026-12-02T22:34:14+00:00",
-            "published-time": "2026-12-02T22:34:23+00:00"
+            "time": "2026-12-08T19:47:27+00:00",
+            "published-time": "2026-12-08T19:47:33+00:00"
         },
         {
             "name": "craftcms/cms",
@@ -5747,11 +5747,11 @@
         },
         {
             "name": "ryssbowh/craft-emails",
-            "version": "3.0.1",
+            "version": "4.0.0",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ryssbowh/craft-emails/zipball/2eba15b916b48d8b7de77d6966e23b236d997098",
-                "reference": "2eba15b916b48d8b7de77d6966e23b236d997098",
+                "url": "https://api.github.com/repos/ryssbowh/craft-emails/zipball/61dacf772601c910dd9e3f1935ffc27ad00b32a6",
+                "reference": "61dacf772601c910dd9e3f1935ffc27ad00b32a6",
                 "shasum": ""
             },
             "require": {
@@ -5789,7 +5789,8 @@
                 "craftcms",
                 "emails"
             ],
-            "time": "2025-03-10T06:43:16+00:00"
+            "time": "2026-05-12T12:55:06+00:00",
+            "published-time": "2026-05-12T12:55:37+00:00"
         },
         {
             "name": "ryssbowh/craft-triggers",
